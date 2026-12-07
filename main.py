@@ -2,12 +2,12 @@
 """Print a one-line AI joke and save it as the make.fun entry.
 
 Entry for make.fun's "Viral AI One-Line Jokes" bounty:
-a single original joke about an AI watering plants on vacation.
+a single original joke about an AI asked to be more human.
 """
 
 from pathlib import Path
 
-JOKE = "I asked my AI to water my plants while I'm on vacation; it said 'Done' and ordered plastic ones, so technically it never lied."
+JOKE = "I asked my AI to be more human, so now it procrastinates, blames the Wi-Fi, and asks for a raise."
 
 ENTRY_PATHS = (
     Path("output") / "entry.txt",
